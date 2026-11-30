@@ -2,6 +2,17 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [SemVer](https://semver.org/lang/zh-CN/)。
 
+## [0.3.1] — 2026-11-30
+
+### 变更
+
+- **积分显示改成 WorkBuddy 那样**：从输入框下方的 `conversation.input.dock` 挪到 `conversation.input.right`，位置变成模型选择器左侧、与推理等级同一行。
+- **只在选中千问办公的模型时显示**：读会话当前的选择（`ctx.modelDirectories`），选到别的 provider 就什么都不画、也不再去查余额。
+- 从「按钮」改成「读数」：去掉 hover 底色与点击刷新，硬币图形 + 数字，悬停出完整句子。
+- 轮询 60 秒 → 120 秒，并补一个窗口 focus 时重读。
+- 读不到时不画（原来是显示 `—`，容易被读成一个余额）。
+- `package.json` 的 `dsh.client.inject` 增加 `@deepseek-ai/dsh-client-ui-model-selection`（读当前选择需要它）。
+
 ## [0.3.0] — 2026-11-26
 
 ### 新增

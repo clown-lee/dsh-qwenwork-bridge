@@ -2,7 +2,7 @@
   "name": "dsh-qwenwork-bridge",
   "displayName": "DSH 千问办公 Bridge",
   "description": "把千问办公（QwenWork）自带的模型接进 DeepSeek Harness — bring the QwenWork desktop app's built-in models into DeepSeek Harness with zero configuration.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": "clown-lee",
   "keywords": [
     "dsh",
@@ -60,7 +60,8 @@
       "platform": "web",
       "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-conversation"
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
       ]
     }
   },
