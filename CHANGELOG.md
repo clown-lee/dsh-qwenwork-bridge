@@ -2,6 +2,13 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [SemVer](https://semver.org/lang/zh-CN/)。
 
+## [0.3.2] — 2026-12-15
+
+### 修复
+
+- **兼容 DSH 0.3.0-rc.2**：`engines.dsh` 放宽为 `^0.2.2-rc.3 || ^0.3.0-rc.2`，`dsh-llm` / `dsh-llm-pi-ai` 的 peer 范围同步放宽；手写的 adapter profile 补上 DSH 0.3 新增的 `requestImageBudgetCount`（默认值 20），修复 HTTP 路由在 0.3 默认要求认证后拿不到数据的问题（显式声明 `auth: 'required'`）。
+- 状态、刷新、余额、签到四个本地路由显式声明 `auth: 'required'`，浏览器同源请求会自动带上登录 cookie。
+
 ## [0.3.1] — 2026-11-30
 
 ### 变更
